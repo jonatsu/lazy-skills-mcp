@@ -1,4 +1,4 @@
 [tools]
-# The first version is the default; the others serve `just test-all-pythons`.
-python = ["3.12.14", "3.13.16", "3.14.9"]
+# uv provides the Pythons: .python-version pins the default, and
+# `just test-all-pythons` asks uv for each version it tests.
 uv = "0.12.21"

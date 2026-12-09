@@ -6,7 +6,8 @@ documents follow. [docs/releasing.md](docs/releasing.md) covers cutting a releas
 ## Set Up a Checkout
 
 You need [uv](https://docs.astral.sh/uv/) and [just](https://just.systems). [mise](https://mise.jdx.dev) is optional:
-`mise install` in the checkout installs the pinned uv and the three Python versions the tests run on.
+`mise install` in the checkout installs the pinned uv. uv provides the Pythons the tests run on, and downloads one that
+is missing.
 
 ```bash
 git clone https://github.com/jonatsu/lazy-skills-mcp
